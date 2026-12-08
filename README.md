@@ -7,7 +7,7 @@
 ## Building now
 
 - **Artha** — a weekly allowance card. Bills and goals on autopilot. The rest is divided into your weekly allowance. [spendwithartha.com](https://spendwithartha.com)
-- **wisprcode** — voice-to-code, system-wide. Say it, the code lands where your cursor is. In private beta. [wisprcode.live](https://wisprcode.live)
+- **wisprcode** — voice-to-code, system-wide. Say it, the code lands where your cursor is. [wisprcode.live](https://wisprcode.live)
 - **Play** — book sports venues nearby. Live on the App Store. [App Store](https://apps.apple.com/app/id6756867220)
 
 ## Shipped

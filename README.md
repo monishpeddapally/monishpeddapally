@@ -13,6 +13,7 @@
 ## Shipped
 
 - **Alarm MCP** — wake your phone when something happens. A wicket falls, a price moves, news breaks. [alarm-mcp](https://github.com/monishpeddapally/alarm-mcp)
+- **UploadKit** — prepare images in the browser before upload. Resize, convert, compress. [uploadkit-browser](https://github.com/monishpeddapally/uploadkit-browser)
 - **AI IoT Network Security** — an ML pipeline that flags threats in IoT network traffic. [ai-iot-network-security](https://github.com/monishpeddapally/ai-iot-network-security)
 - **Hostel Management System** — full-stack bookings and auth for hostels. [hostel-management-system](https://github.com/monishpeddapally/hostel-management-system)
 
